@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dr. Klinghardt 與五個療癒層次｜干擾睡眠的八大因素</title>
+<meta name="description" content="Dietrich Klinghardt 醫師提出的生命多層次概念：身體、能量、心智、超個人、靈性五個療癒層次，以及全人自我照護的三個建議。">
+<meta property="og:title" content="Dr. Klinghardt 與五個療癒層次">
+<meta property="og:description" content="無條件的愛，是生命最強大的療癒者。">
+<meta property="og:type" content="article">
+<meta name="theme-color" content="#eef1f6">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌙</text></svg>">
+<link rel="stylesheet" href="style.css">
+<style>
+
+  .bio dl { display: grid; grid-template-columns: auto 1fr; gap: 6px 14px; margin: 10px 0 0; font-size: .95rem; }
+  .bio dt { color: var(--muted); }
+  .bio dd { margin: 0; }
+
+  /* 五層 */
+  .layers { display: flex; flex-direction: column; gap: 10px; margin-top: 14px; }
+  .layer { border-radius: var(--radius); background: var(--paper); border: 1px solid var(--line); overflow: hidden; }
+  .layer > button {
+    all: unset; box-sizing: border-box; cursor: pointer; width: 100%; display: flex; align-items: center; gap: 14px; padding: 14px 18px;
+  }
+  .layer > button:focus-visible { outline: 2px solid var(--night); outline-offset: -2px; }
+  .layer .lv {
+    flex-shrink: 0; width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center;
+    font-weight: 700; color: #fff; font-size: 1.1rem;
+  }
+  .layer .tt { flex: 1; }
+  .layer .tt b { display: block; font-size: 1.08rem; }
+  .layer .tt span { font-size: .85rem; color: var(--muted); }
+  .layer .arrow { color: var(--muted); transition: transform .2s; }
+  .layer.open .arrow { transform: rotate(90deg); }
+  .layer .body { display: none; padding: 0 20px 16px 76px; }
+  .layer.open .body { display: block; }
+  @media (max-width: 560px) { .layer .body { padding-left: 20px; } }
+  .layer .body p:last-child { margin-bottom: 0; }
+
+  .l1 .lv { background: #6b7a8f; } .l2 .lv { background: #4f7f9c; } .l3 .lv { background: #3f6f8a; }
+  .l4 .lv { background: #45558a; } .l5 .lv { background: #b7862a; }
+  .self-can { margin: 6px 0 0 76px; font-size: .78rem; color: var(--calm); }
+  .bracket { border-left: 3px solid var(--calm); padding-left: 10px; margin: 2px 0 4px; font-size: .82rem; color: var(--calm); font-weight: 600; }
+
+  .advice { counter-reset: a; }
+  .advice > .card { position: relative; padding-left: 70px; }
+  .advice > .card::before {
+    counter-increment: a; content: counter(a); position: absolute; left: 20px; top: 20px;
+    width: 34px; height: 34px; border-radius: 50%; background: var(--calm); color: #fff;
+    display: grid; place-items: center; font-weight: 700;
+  }
+  @media (max-width: 560px) { .advice > .card { padding-left: 22px; padding-top: 64px; } }
+  .advice h3 { margin-top: 0; }
+  .advice ul { padding-left: 1.2em; margin: 6px 0 10px; }
+  .warn { background: var(--moon-soft); border-radius: 12px; padding: 10px 14px; font-weight: 600; margin: 10px 0; }
+</style>
+</head>
+<body>
+<main>
+  <a class="back" href="https://ccc99188-oss.github.io/">← 回作品集</a>
+
+  <nav class="tabs-top" aria-label="分頁">
+    <a href="./">干擾睡眠的八大因素</a>
+    <a href="klinghardt.html" class="on" aria-current="page">Dr. Klinghardt 與五個療癒層次</a>
+  </nav>
+
+  <header class="hero">
+    <div class="emoji">🪷</div>
+    <h1 style="font-size:clamp(1.7rem,7vw,2.4rem)">五個療癒層次</h1>
+    <p class="sub">Dr. Klinghardt 的生命多層次概念</p>
+  </header>
+
+  <section style="margin-top:8px">
+    <h2><span class="no">01</span>認識 Dr. Klinghardt</h2>
+    <div class="card bio">
+      <p><b>Dietrich Klinghardt, MD, PhD</b>，德國出身的醫師，後來在美國執業與教學，長年投入慢性病、神經療法（neural therapy）與整合醫學，並創立 Klinghardt Academy 培訓醫療人員。</p>
+      <p style="margin:0">他從臨床觀察整理出「阻礙慢性疾病調節的七種因子」：結構、毒素、營養、過敏（食物不耐）、地場、能量、情緒。本站<a href="./#factors">八大因素</a>就是以這七種因子為架構，再加上當代常見的褪黑激素節律。這些因子，也可以放進他提出的「五個療癒層次」來理解。</p>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="no">02</span>生命的五個層次</h2>
+    <p class="muted">點選每一層看說明。由下往上，從最具體的身體開始。</p>
+    <div class="layers" id="layers">
+
+      <div class="layer l5">
+        <button aria-expanded="false"><span class="lv">5</span><span class="tt"><b>靈性層</b><span>與神聖的連結</span></span><span class="arrow">›</span></button>
+        <div class="body">
+          <p>最高層涉及個人與靈性源頭的連結。</p>
+          <p>Klinghardt 尊重這是非常個人、也應被保護的私密領域。</p>
+          <p>此處的療癒支持個體與更高的意義與目的對齊，從而促成整體的身心健康。</p>
+        </div>
+      </div>
+
+      <div class="layer l4">
+        <button aria-expanded="false"><span class="lv">4</span><span class="tt"><b>超個人層</b><span>祖先與跨世代創傷</span></span><span class="arrow">›</span></button>
+        <div class="body">
+          <p>超越個人心理的範疇，超個人療癒會處理從家族血脈承襲而來的創傷，例如：大屠殺這類歷史事件。</p>
+          <p>它們可能透過「向下因果」（downward causation）在身體層面表現出來。處理這些祖先的創傷，可能在身心各層面引發深刻的療癒。</p>
+          <p>對祖先與跨世代創傷有幫助的方法包括家族排列（family constellations）與創傷知情整骨療法。</p>
+        </div>
+      </div>
+
+      <div class="bracket">▼ 以下前三層：你做得到的範圍</div>
+
+      <div class="layer l3">
+        <button aria-expanded="false"><span class="lv">3</span><span class="tt"><b>心智層</b><span>心理療癒與創傷化解</span></span><span class="arrow">›</span></button>
+        <div class="body">
+          <p>未被處理的情緒創傷可能會讓疾病延續。</p>
+          <p>Klinghardt 很早就採用眼動技術（可視為 EMDR 的前身之一）來處理心理阻塞。其他可能有助於創傷化解的方法包括能量療癒、創傷知情整骨療法（trauma-informed osteopathy）與身體經驗療法（somatic experiencing）。</p>
+          <p>在這一層的療癒，重點在於化解會影響身體健康的衝突與創傷。</p>
+          <p class="small muted">對應八大因素：<a href="./#factors">情緒創傷・靈性困擾</a></p>
+        </div>
+      </div>
+
+      <div class="layer l2">
+        <button aria-expanded="false"><span class="lv">2</span><span class="tt"><b>能量層</b><span>電磁與生物能量的平衡</span></span><span class="arrow">›</span></button>
+        <div class="body">
+          <p>能量體涵蓋細胞與組織內微妙的電性與光子活動。</p>
+          <p>針灸、指壓、磁場療法、整骨療法，以及各種光療等技術，都是針對這一層。目標是恢復生物電的和諧、改善細胞功能。</p>
+          <p class="small muted">對應八大因素：<a href="./#factors">能量紊亂、地場壓力、褪黑激素節律</a></p>
+        </div>
+      </div>
+
+      <div class="layer l1 open">
+        <button aria-expanded="true"><span class="lv">1</span><span class="tt"><b>身體層</b><span>排毒與感染控制</span></span><span class="arrow">›</span></button>
+        <div class="body">
+          <p>起點是處理「感染」（細菌、病毒、黴菌、寄生蟲）、「有毒金屬負荷」（如汞、鉛、鋁）以及「結構性失衡」。</p>
+          <p>Klinghardt 強調，重金屬排毒與治療潛在感染非常重要，因為這些因素往往會導致或維持慢性症狀。</p>
+          <p class="small muted">對應八大因素：<a href="./#factors">結構異常、毒素累積、營養缺乏、食物不耐</a></p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="no">03</span>全人自我照護的三個建議</h2>
+    <p>如果要以「五層療癒」作為徹底全人自我照護的藍圖，Dr. Klinghardt 給我們的三個最重要建議：</p>
+    <div class="advice">
+      <div class="card">
+        <h3>把最多的時間與注意力放在你做得到的「前三層」</h3>
+        <p>這代表：</p>
+        <ul>
+          <li>吃得對、睡得好、規律運動，並在運動後採取健康的恢復方式；</li>
+          <li>必要時補充營養品，以處理目前的缺乏或某些基因特質，例如甲基化能力較弱或缺鐵。</li>
+          <li>同時也要滋養你的能量體：按摩、針灸、到流動的水邊或海邊待一段時間、盡可能赤腳踩在土地上、聽好音樂或做引導式觀想。</li>
+          <li>盡量減少媒體與螢幕時間。</li>
+          <li>並且與值得信任的靈性健康工作者或心理治療師合作，協助你釐清困惑、處理尚未解開的心理或情緒衝突。</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>選擇用全貌來看待你的健康</h3>
+        <p>這需要你找到能支持「完整的你」的醫療提供者。</p>
+        <p>也就是說，不要只滿足於匆忙的急診／門診醫師，能開一張處方箋替你暫時控制症狀就算了。同時也不要因為現代醫療此刻看起來問題重重、系統失靈，或只是因為你不喜歡醫師，就把現代醫學一概否定。</p>
+        <div class="warn">⚠️ 要小心任何自稱整體、整合或功能醫學的從業者，卻鼓勵你不要看醫師。</div>
+        <p style="margin:0">請尋找溫和、願意花時間聆聽你需求的醫師，並願意協助你把其他療法納入整體計畫；而不是那種會跟你對抗、嘲笑你想改飲食、或想用營養補充方案取代處方藥的人。</p>
+      </div>
+
+      <div class="card">
+        <h3>不要放棄療癒你自己的家庭</h3>
+        <p>每個人都有療癒的潛力，即使你的家族史充滿衝突或虐待。（在這種情況下，你不一定需要去面對施虐者；如有需要，請尋求專業支持。）</p>
+        <p><b>永遠先療癒你自己。</b>並且回到第五層：依循你的靈性覺知來面對這一步。</p>
+        <p>如果你做得到，請把意向放在「同一代人之間有愛與尊重」。如果你很幸運，上兩代家人仍健在，也請以充滿愛的方式照顧那些關係。若無法面對面做到，也可以透過書寫日記、療癒儀式、祭壇工作或祈禱來完成。</p>
+        <p>「家庭」是一個很廣的概念，包含幼年夭折的孩子、離婚後失聯的配偶或父母、被收養孩子的生父母與手足、難產過世的母親、以及戰爭中死去的祖父等。</p>
+        <p>這類療癒，涉及（在可能的情況下）與所有仍在世的人建立關係與溝通，同時也以愛的記憶懷抱那些已不在的人。</p>
+        <p style="margin:0">祖先療癒是家族療癒中非常強大的工具：當我們療癒過去，也就在為自己與後代創造更健康的未來。</p>
+      </div>
+    </div>
+
+    <blockquote class="big" style="margin-top:18px">
+      最後，別忘了：無條件的愛，是生命最強大的療癒者。<br>我們相信：愛能療癒。
+    </blockquote>
+  </section>
+
+  <div class="disclaimer">
+    本頁為一般衛教資訊與觀點介紹，不能取代個別的診斷與治療。文中提到的療法多屬整合醫學範疇，選擇前請與您的醫師討論；正在服用的藥物請勿自行停用。
+  </div>
+
+  <section>
+    <h2 style="font-size:1.1rem">出處</h2>
+    <ol class="refs">
+      <li>Klinghardt D. 〈五個療癒層次〉（The Five Levels of Healing）. <i>Explore!</i> 2005;14(4).</li>
+    </ol>
+  </section>
+
+  <footer class="end">林俊言｜睡眠衛教 · <a href="./" style="color:inherit">回到八大因素</a></footer>
+</main>
+
+<script>
+  document.querySelectorAll(".layer > button").forEach(btn => {
+    btn.onclick = () => {
+      const layer = btn.parentElement;
+      const open = layer.classList.toggle("open");
+      btn.setAttribute("aria-expanded", open);
+    };
+  });
+</script>
+</body>
+</html>
